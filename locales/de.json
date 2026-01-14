@@ -1,0 +1,25 @@
+{
+  "categories": {
+    "exchanges": "Tauschen",
+    "lend": "Leihen, verleihen und verdienen",
+    "spend": "Ausgeben",
+    "finance-tools": "Finanzinstrumente",
+    "social-impact": "Wirkung",
+    "social": "Sozial",
+    "nfts": "NFTs",
+    "games": "Spiele"
+  },
+  "dapps": {
+    "mobius": "Tausche Stablecoins und verdiene Rewards",
+    "symmetric": "Zugang zu DeFi mit einem einzigartigen Risikofonds für zusätzliche Sicherheit",
+    "ubeswap": "Tausche beliebige Token, trete einem Pool bei oder baue dein Kryptowährung auf",
+    "moola": "Leihe, verleihe, oder füge Krypto zu einem Pool hinzu, um Rewards zu verdienen",
+    "celotracker": "Verwalte dein Celo Portfolio von DeFi bis NFTs",
+    "celotax": "Analysiere deine Transaktionen für Steuern oder Buchhaltung",
+    "impactmarket": "Gemeinden in Not unterstützen und Armut lindern",
+    "nomspace": "Erstelle einen eindeutigen Benutzernamen für deine Celo Adressen",
+    "poofcash": "Mach deine Transaktionen unauffindbar",
+    "bidali": "Verwende Krypto, um Geschenkkarten zu kaufen",
+    "immortaldao-finance": "Mitwirkung bei Bonding und Staking deine IMMO-Tokens, um Rewards zu verdienen"
+  }
+}
